@@ -1,6 +1,6 @@
 ---
 title: Your voice stays on your phone
-updated: 2026-12-26
+updated: 2026-12-28
 ---
 
 Ploy Thai Tones helps you learn to hear and say the tones of Thai. We built it to work without collecting your personal information.
@@ -58,4 +58,4 @@ Ploy Thai Tones is intended for adults and is not directed at children under 13.
 
 ## Changes and contact
 
-If this policy changes, we will update this page and the date above. A contact email will be added here before the app is released.
+If this policy changes, we will update this page and the date above. Questions: [creativemountaindevelopment@gmail.com](mailto:creativemountaindevelopment@gmail.com)
