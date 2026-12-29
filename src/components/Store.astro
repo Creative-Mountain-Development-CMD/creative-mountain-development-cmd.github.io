@@ -1,0 +1,15 @@
+---
+import { CONTACT, UI, type App, type Lang } from '../lib/site';
+interface Props { app: App; lang: Lang }
+const { app, lang } = Astro.props;
+const t = UI[lang];
+const copy = app.data.copy[lang]!;
+const { googlePlay, appStore } = app.data.store;
+---
+<div class="store">
+  {googlePlay && <a class="button" href={googlePlay}>{t.googlePlay}</a>}
+  {appStore && <a class="button" href={appStore}>{t.appStore}</a>}
+  {!googlePlay && !appStore && <p class="soon">{copy.status ?? t.soon}</p>}
+  {copy.email && <a class="button" href={`mailto:${CONTACT}?subject=${encodeURIComponent(copy.email.subject)}`}>{copy.email.label}</a>}
+  {copy.note && <p class="note">{copy.note}</p>}
+</div>

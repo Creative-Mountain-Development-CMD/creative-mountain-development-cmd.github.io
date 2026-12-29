@@ -1,0 +1,22 @@
+{
+  "name": "cmd-apps",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build && node scripts/check-links.mjs",
+    "preview": "astro preview"
+  },
+  "dependencies": {
+    "@fontsource/anuphan": "^6.0.1",
+    "@fontsource/bai-jamjuree": "^6.0.1",
+    "@fontsource/bowlby-one": "^6.0.0",
+    "@fontsource/chakra-petch": "^6.0.1",
+    "@fontsource/ibm-plex-sans-thai": "^6.0.0",
+    "@fontsource/ibm-plex-sans-thai-looped": "^6.0.0",
+    "@fontsource/noto-serif-thai": "^6.0.0",
+    "@fontsource/plus-jakarta-sans": "^6.0.1",
+    "astro": "^7.5.4"
+  }
+}

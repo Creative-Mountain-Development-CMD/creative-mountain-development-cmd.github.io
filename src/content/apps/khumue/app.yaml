@@ -1,0 +1,78 @@
+order: 6
+languages: [th, en]
+name: { th: คู่มือ, en: Khumue }
+icon: ./icon.svg
+store: { googlePlay: null }
+theme:
+  background: "#FFFFFF"
+  panel: "#F3F4F5"
+  text: "#0C0D0F"
+  muted: "#5B6069"
+  line: "#D9DBDE"
+  accent: "#0C0D0F"
+  onAccent: "#FFFFFF"
+  display: chakra-petch
+  pattern: none
+copy:
+  th:
+    title: คู่มือ · ถามเรื่องเครื่องใช้ไฟฟ้าในบ้านเป็นภาษาไทย
+    description: อัปโหลดคู่มือเครื่องใช้ไฟฟ้า แล้วถามเป็นภาษาไทย แม้คู่มือจะเป็นภาษาอังกฤษ คำตอบมาจากคู่มือของคุณ พร้อมบอกหน้าที่มา
+    status: กำลังพัฒนา ยังไม่เปิดให้ใช้
+    headline: |-
+      คู่มือเป็นภาษาอังกฤษ
+      ก็ถามเป็นภาษาไทยได้
+    lede: เครื่องขึ้นรหัส ไฟกะพริบ หรือหาปุ่มรีเซ็ตไม่เจอ เก็บคู่มือไว้ที่เดียว แล้วถามเป็นภาษาไทยได้เลย คำตอบมาจากคู่มือของคุณเอง พร้อมบอกว่าอยู่หน้าไหน
+    email: { label: อยากลองใช้ ส่งอีเมลมาบอก, subject: อยากลองใช้คู่มือ }
+    note: เปิดให้สมัครเมื่อไร จะตอบกลับไปบอก
+    wide: { image: ./chat-desktop-th.webp, small: ./chat-phone-th.webp, alt: "หน้าจอแชตของคู่มือ ถามว่าเครื่องล้างจานขึ้น E15 ทำไงดี แล้วได้คำตอบเป็นขั้นตอนภาษาไทย ที่มา Dishwasher user manual หน้า 42" }
+    sections:
+      - type: display
+        code: E15
+        title: เครื่องบอกแค่รหัส
+        text: ส่วนคู่มือบอกว่ารหัสนั้นแปลว่าอะไร และต้องทำอะไรต่อ แอปหาหน้านั้นให้ แล้วอธิบายเป็นภาษาไทย
+      - type: steps
+        title: ใช้ยังไง
+        items:
+          - { title: เพิ่มคู่มือ, text: "อัปโหลดไฟล์ PDF หรือถ่ายรูปป้ายรุ่นที่ตัวเครื่อง แล้วระบบจะลองหาคู่มือให้" }
+          - { title: ถามแบบที่พูดกันปกติ, text: "พิมพ์ถามเป็นภาษาไทย หรือถ่ายรูปหน้าจอที่ขึ้นรหัสส่งมาก็ได้" }
+          - { title: ได้คำตอบพร้อมหน้าที่มา, text: "กดที่มาเพื่อเปิดคู่มือหน้านั้นดูเองได้ ปุ่มกับเมนูเรียกตามที่พิมพ์บนเครื่อง" }
+      - type: rows
+        title: อ่านได้ทั้งคู่มือภาษาอังกฤษ ภาษาไทย และไฟล์สแกน
+        items:
+          - { title: ภาษาอังกฤษ, text: "แปลเป็นภาษาไทยตอนตอบ ชื่อปุ่มคงไว้ตามที่พิมพ์บนเครื่อง" }
+          - { title: ภาษาไทย, text: "แยกคำภาษาไทยเองเพื่อให้ค้นเจอ แม้ข้อความไม่มีเว้นวรรค" }
+          - { title: ไฟล์สแกน, text: "ระบบอ่านจากภาพหน้ากระดาษแทน" }
+      - type: statement
+        text: ถ้าคู่มือไม่ได้เขียนไว้ ระบบจะบอกว่าไม่เจอ
+        detail: ไม่เดา ไม่แต่งขั้นตอนขึ้นเอง คู่มือและบันทึกเห็นได้เฉพาะบัญชีของคุณ และลบได้ทุกเมื่อ
+  en:
+    title: "Khumue: ask about your home appliances in Thai"
+    description: Upload your appliance manuals and ask in Thai, even when the manual is in English. Answers come from your own manuals, with the page cited.
+    status: In development, not open yet
+    headline: |-
+      The manual is in English.
+      Ask in your own words.
+    lede: An error code, a blinking light, a reset button you can’t find. Keep your manuals in one place and ask in Thai or English. Answers come from your own manuals, with the page cited.
+    email: { label: Want to try it? Email us, subject: "Khumue: I would like to try it" }
+    note: Sign-up isn’t open yet. We’ll write back when it is.
+    wide: { image: ./chat-desktop-en.webp, small: ./chat-phone-en.webp, alt: "Khumue chat screen: a question about dishwasher error E15 answered in steps, citing Dishwasher user manual, page 42" }
+    sections:
+      - type: display
+        code: E15
+        title: The machine only shows a code
+        text: The manual says what it means and what to do next. Khumue finds that page and explains it in plain language.
+      - type: steps
+        title: How it works
+        items:
+          - { title: Add your manuals, text: "Upload a PDF, or photograph the rating label on the machine and Khumue looks for the manual." }
+          - { title: Ask the way you talk, text: "Type a question in Thai or English, or send a photo of the display showing the code." }
+          - { title: Get the answer and the page, text: "Tap the source to open the manual at that page. Buttons and menus keep the names printed on the machine." }
+      - type: rows
+        title: Reads English and Thai manuals, and scans
+        items:
+          - { title: English, text: "Answers keep button names exactly as printed on the machine" }
+          - { title: Thai, text: "Thai is split into words so it can be searched, even without spaces" }
+          - { title: Scans, text: "Read from the page images instead" }
+      - type: statement
+        text: If the manual doesn’t say, you’re told so
+        detail: No guessing and no made-up steps. Your manuals and notes are visible only to your account, and you can delete them anytime.

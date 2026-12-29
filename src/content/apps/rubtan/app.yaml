@@ -1,0 +1,101 @@
+order: 5
+languages: [th, en]
+name: { th: รับแทน, en: Rubtan }
+icon: ./icon.png
+shareImage: ./og.png
+store: { googlePlay: null }
+theme:
+  background: "#EDEFEC"
+  panel: "#FBFCFA"
+  text: "#17191C"
+  muted: "#555B62"
+  line: "#CFDAE6"
+  accent: "#0B6B57"
+  onAccent: "#FFFFFF"
+  display: bai-jamjuree
+  pattern: none
+copy:
+  th:
+    title: รับแทน · ให้ AI รับสายเบอร์แปลกแทน
+    description: น้องรับเป็น AI ที่คุยภาษาไทย รับสายเบอร์แปลกแทนคุณ แล้วถามให้ว่าใครโทรมา มีธุระอะไร
+    headline: |-
+      เบอร์แปลกโทรมา
+      ไม่ต้องรับเอง
+      น้องรับรับให้
+    lede: น้องรับเป็น AI ที่คุยภาษาไทย รับสายแทนแล้วถามให้ว่าใครโทรมา มีธุระอะไร ถ้าเป็นสายที่ควรรับ จะเห็นบทสนทนาขึ้นบนมือถือตอนนั้นเลย กดรับต่อได้ทันที
+    status: ยังเป็นต้นแบบ กำลังทดสอบ
+    note: ยังไม่เปิดให้โหลด
+    log:
+      title: สมุดรับสาย
+      caption: ภาพประกอบ หนึ่งวันที่ไม่ต้องรับเองสักสาย
+      items:
+        - { time: "09:12", title: ไรเดอร์ส่งของ, text: มาส่งพัสดุ บอกให้วางไว้หน้าประตูแล้ว, tag: จบเอง }
+        - { time: "10:40", title: อ้างเป็นตำรวจ เบอร์ +697, text: บอกว่าบัญชีเราพัวพันคดีฟอกเงิน จะให้โอนเงินไปตรวจ วางสายไปแล้ว, tag: มิจฉาชีพ, alert: true }
+        - { time: "13:05", title: คลินิกทันตกรรม, text: ขอเลื่อนนัดเป็นพฤหัสหน้า 10 โมง ให้โทรกลับไปยืนยัน, tag: โทรกลับ }
+        - { time: "15:30", title: เซลส์ประกันรถ, text: บอกไปว่าไม่สนใจ ให้ลบเบอร์ออกแล้ว, tag: ไม่สนใจ }
+    sections:
+      - type: statement
+        text: ปี 2025 มิจฉาชีพโทรหาคนไทยราว 39 ล้านสาย
+        detail: เบอร์แปลกเลยไม่มีใครอยากรับ แต่คลินิก ธนาคาร ลูกค้าใหม่ หรือไรเดอร์ ก็โทรมาจากเบอร์แปลกเหมือนกัน
+        source: ตัวเลขจาก Whoscall ปี 2025
+      - type: steps
+        title: รับสายแทนยังไง
+        items:
+          - { title: เบอร์ที่ไม่ได้บันทึกไว้ วิ่งไปหาน้องรับก่อน, text: "Android ใช้แอปของเราคัดสายก่อนเครื่องดัง iPhone ใช้วิธีโอนสาย ตอนนี้กำลังลองกับ AIS, True-dtac และ NT" }
+          - { title: น้องรับรับสาย คุยภาษาไทย, text: "บอกคนโทรก่อนว่าเป็นผู้ช่วยอัตโนมัติ และสายนี้จะถูกถอดเป็นข้อความ แล้วถามชื่อกับธุระ" }
+          - { title: ดูบนมือถือ แล้วเลือกเอง, text: "เห็นบทสนทนาระหว่างที่คุยกันอยู่ พร้อมคะแนนความเสี่ยงมิจฉาชีพ จะกดรับต่อหรือบล็อกเบอร์ก็ได้" }
+      - type: features
+        title: หน้าจอจริงจากต้นแบบ
+        items:
+          - { image: ./screen-scam.webp, alt: "หน้าจอเจ้าของเครื่อง น่าจะเป็นมิจฉาชีพ ความเสี่ยง 90", title: สายมิจฉาชีพ เสี่ยง 90, text: "อ้างเป็นบริษัทขนส่งให้โอนสายไปหาตำรวจ น้องรับแนะนำให้บล็อกและแจ้งสายด่วน 1441 แล้ววางสายให้" }
+          - { image: ./screen-family.webp, alt: "หน้าจอเจ้าของเครื่อง คนรู้จัก แนะนำให้รับสาย", title: แม่โทรจากเบอร์ใหม่ แนะนำให้รับ, text: "แม่โทรมาจากเบอร์โรงพยาบาล น้องรับแนะนำให้รับสาย" }
+        footnote: ถ่ายจากหน้าทดลองบนเว็บของต้นแบบ ใช้สมองแบบสาธิต ไม่ได้เรียก AI จริง
+      - type: questions
+        title: คำถามที่พบบ่อย
+        items:
+          - { title: อัดเสียงสายไว้ไหม, text: "ไม่อัดเสียง เสียงถูกถอดเป็นข้อความระหว่างคุย ข้อความเก็บไว้ในประวัติสาย 30 วันแล้วลบ" }
+          - { title: คนโทรรู้ไหมว่าคุยกับ AI, text: "รู้ น้องรับแนะนำตัวว่าเป็นผู้ช่วยอัตโนมัติที่รับสายแทนเจ้าของเบอร์" }
+          - { title: คนในรายชื่อจะโดนคัดด้วยไหม, text: "บน Android ไม่โดน คนในรายชื่อโทรมาเครื่องดังตามปกติ" }
+          - { title: ราคาเท่าไหร่, text: "ยังไม่ได้กำหนดราคา" }
+  en:
+    title: "Rubtan: let AI answer unknown numbers for you"
+    description: Nong Rub is an AI that speaks Thai, answers calls from unknown numbers, and finds out who is calling and why.
+    headline: |-
+      Unknown number?
+      Don’t pick up.
+      Nong Rub will.
+    lede: Rubtan is a call-screening assistant for people in Thailand. Its AI, Nong Rub, answers calls from numbers you haven’t saved and talks to the caller in Thai. For the calls that matter, you watch the conversation live and can take over with one tap.
+    status: A working prototype in testing
+    note: Not available to download yet.
+    log:
+      title: Call log
+      caption: "Illustration: a day without answering a single unknown call"
+      items:
+        - { time: "09:12", title: Delivery rider, text: Parcel delivery. Told them to leave it at the door., tag: Handled }
+        - { time: "10:40", title: "“Police”, from +697", text: Said your account is in a money-laundering case and wanted a transfer. Hung up on them., tag: Scam, alert: true }
+        - { time: "13:05", title: Dental clinic, text: "Wants to move your appointment to next Thu, 10 am. Call back to confirm.", tag: Call back }
+        - { time: "15:30", title: Car insurance sales, text: Said you’re not interested and asked them to remove your number., tag: No thanks }
+    sections:
+      - type: statement
+        text: In 2025, scammers called people in Thailand about 39 million times
+        detail: "So nobody answers unknown numbers. But clinics, banks, new customers and delivery riders call from unknown numbers too."
+        source: "Figure: Whoscall 2025 report"
+      - type: steps
+        title: How it works
+        items:
+          - { title: Numbers you haven’t saved go to Nong Rub first, text: "On Android, our app screens the call before your phone rings. On iPhone it works through call forwarding, which we’re testing with AIS, True-dtac and NT." }
+          - { title: Nong Rub answers and talks in Thai, text: "She first tells the caller she’s an automated assistant and that the call is being transcribed, then asks who they are and what it’s about." }
+          - { title: "Watch on your phone, then decide", text: "You see the conversation as it happens, with a scam-risk score. Take the call or block the number." }
+      - type: features
+        title: Real screens from the prototype
+        items:
+          - { image: ./screen-scam.webp, alt: "Owner screen: likely scam, risk 90", title: "Scam call, risk 90", text: "A “courier” putting you through to “the police”. Nong Rub suggests blocking and reporting to the 1441 hotline, and ends the call." }
+          - { image: ./screen-family.webp, alt: "Owner screen: someone you know, pick up suggested", title: "Mum on a new number, pick up", text: "Mum calling from a hospital phone. Nong Rub suggests you pick up." }
+        footnote: "Captured from the prototype’s browser demo, running its built-in demo brain rather than the full AI."
+      - type: questions
+        title: Questions
+        items:
+          - { title: Are calls recorded?, text: "No audio is recorded. Speech is turned into text during the call, and the text stays in your call log for 30 days before it’s deleted." }
+          - { title: Does the caller know it’s an AI?, text: "Yes. Nong Rub introduces herself as an automated assistant answering for the owner of the number." }
+          - { title: Will people in my contacts be screened?, text: "Not on Android. Your contacts ring through as normal." }
+          - { title: How much will it cost?, text: "There’s no price yet." }

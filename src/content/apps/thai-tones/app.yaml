@@ -1,0 +1,52 @@
+order: 2
+languages: [en]
+name: { en: Ploy Thai Tones }
+icon: ./icon.png
+shareImage: ./og.png
+store: { googlePlay: null }
+theme:
+  background: "#F4F2FA"
+  panel: "#FFFFFF"
+  text: "#16161A"
+  muted: "#4A4A55"
+  line: "#D9D4EA"
+  accent: "#6B49F0"
+  onAccent: "#FFFFFF"
+  display: bowlby
+  pattern: none
+copy:
+  en:
+    title: "Ploy Thai Tones: learn to hear and say the five Thai tones"
+    description: Hear a Thai word, say it, and see your pitch drawn over a Thai reference voice, with a tip on what your tone did.
+    headline: |-
+      Same sound.
+      New word.
+    lede: In Thai, มา (come), ม้า (horse) and หมา (dog) differ only by tone. Ploy Thai Tones trains just that. You hear a word, say it, and see your pitch drawn over a Thai reference voice, with a tip on what your tone did.
+    note: Not released yet. The app is a working test build that hasn’t been tried on real phones.
+    hero: [{ image: ./say-it.webp, alt: "The Say it screen: the word ม้า (máa, horse), a pitch chart with Mali’s line in violet and the learner’s in coral, and a tip on how to make a high tone." }]
+    sections:
+      - type: sounds
+        title: Hear the five tones
+        text: Five words, one for each tone. These are Mali’s clips from the app.
+        items:
+          - { sound: mid, word: มา, title: Mid, text: "come" }
+          - { sound: low, word: ข่า, title: Low, text: "galangal" }
+          - { sound: falling, word: ค่า, title: Falling, text: "value" }
+          - { sound: high, word: ม้า, title: High, text: "horse" }
+          - { sound: rising, word: หมา, title: Rising, text: "dog" }
+      - type: features
+        title: Three ways to practise
+        items:
+          - { image: ./tones.webp, alt: "The five tones lesson, each tone with Mali’s pitch line and example words.", title: Meet the tones, text: "Each tone with Mali’s pitch line and words to play. All the audio is in the app, so practice works offline." }
+          - { image: ./which-tone.webp, alt: "Which tone? drill for the word หมา with Rising marked correct.", title: Which tone?, text: "Listen and pick the tone, using sets like มา / ม้า / หมา." }
+          - { image: ./shadow.webp, alt: "Shadow drill for the phrase สบายดีไหม with both pitch lines.", title: Shadow a phrase, text: "Say a whole phrase and see where your melody drifts from Mali’s." }
+      - type: rows
+        title: What’s in it
+        items:
+          - { title: 209 words and phrases, text: "10 units, from polite talk and numbers to food, getting around and a travel pack" }
+          - { title: Spaced review, text: "Words you miss come back until they stick" }
+          - { title: Mali’s voice, text: "A Thai voice made with ElevenLabs" }
+          - { title: Its limits, text: "Single words get a tone verdict. In phrases it compares the whole melody, not each tone" }
+      - type: statement
+        text: Your voice stays on your phone
+        detail: The app analyses it in memory to draw the pitch line. It is never saved to a file or sent anywhere.

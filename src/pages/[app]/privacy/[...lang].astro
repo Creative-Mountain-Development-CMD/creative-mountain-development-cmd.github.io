@@ -1,0 +1,24 @@
+---
+import { getEntry, render } from 'astro:content';
+import AppLayout from '../../../layouts/AppLayout.astro';
+import { appRoutes, UI, type App, type Lang } from '../../../lib/site';
+
+export const getStaticPaths = appRoutes;
+interface Props { app: App; lang: Lang }
+const { app, lang } = Astro.props;
+const t = UI[lang];
+const entry = await getEntry('privacy', `${app.id}/privacy.${lang}`);
+if (!entry) throw new Error(`${app.id}: privacy.${lang}.md is missing`);
+const { Content } = await render(entry);
+const name = app.data.name[lang]!;
+const date = new Intl.DateTimeFormat(lang === 'th' ? 'th-TH' : 'en-GB', { dateStyle: 'long', timeZone: 'UTC' }).format(entry.data.updated);
+---
+<AppLayout app={app} lang={lang} title={`${entry.data.title} · ${name}`} description={`${t.privacy}: ${name}`} page="privacy">
+  <article class="policy wrap">
+    <h1>{entry.data.title}</h1>
+    <p class="fine">{name} · {t.updated} {date}</p>
+    <Content />
+    <h2>{t.websiteTitle}</h2>
+    <p>{t.website}</p>
+  </article>
+</AppLayout>

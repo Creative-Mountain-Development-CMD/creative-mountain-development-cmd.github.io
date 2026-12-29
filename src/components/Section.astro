@@ -1,0 +1,51 @@
+---
+import { UI, type App, type Lang } from '../lib/site';
+type Copy = NonNullable<App['data']['copy']['th']>;
+interface Props { section: Copy['sections'][number]; app: App; lang: Lang }
+const { section: s, app, lang } = Astro.props;
+const clips = import.meta.glob<string>('../content/apps/*/*.mp3', { query: '?url', import: 'default', eager: true });
+const clip = (name: string) => {
+  const src = clips[`../content/apps/${app.id}/${name}.mp3`];
+  if (!src) throw new Error(`${app.id}: no sound file "${name}.mp3"`);
+  return src;
+};
+---
+<section class={`section ${s.type}`}>
+  <div class="wrap">
+    {'title' in s && s.title && s.type !== 'display' && <h2>{s.title}</h2>}
+
+    {s.type === 'rows' && <dl>{s.items.map((i) => <div><dt>{i.title}</dt><dd>{i.text}</dd></div>)}</dl>}
+
+    {s.type === 'steps' && <ol>{s.items.map((i) => <li><h3>{i.title}</h3><p>{i.text}</p></li>)}</ol>}
+
+    {s.type === 'questions' && s.items.map((i) => <details><summary>{i.title}</summary><p>{i.text}</p></details>)}
+
+    {s.type === 'numbers' && <><p class="intro">{s.text}</p><ul>{s.items.map((i) => <li><b>{i.title}</b><span>{i.text}</span></li>)}</ul></>}
+
+    {s.type === 'list' && <><ul>{s.items.map((i) => <li>{i}</li>)}</ul>{s.footnote && <p class="fine">{s.footnote}</p>}</>}
+
+    {s.type === 'statement' && <><p class="big">{s.text}</p><p class="detail">{s.detail}</p>{s.source && <p class="fine">{s.source}</p>}</>}
+
+    {s.type === 'display' && <><p class="lcd" aria-hidden="true">{s.code}</p><div><h2>{s.title}</h2><p>{s.text}</p></div></>}
+
+    {s.type === 'cards' && <div class="fan" aria-hidden="true">{s.images.map((i) => <img src={i.src} width={i.width} height={i.height} alt="" />)}</div>}
+
+    {s.type === 'cast' && <ul>{s.items.map((i) => <li><img src={i.image.src} width={i.image.width} height={i.image.height} alt="" loading="lazy" /><h3>{i.title}</h3><p>{i.text}</p></li>)}</ul>}
+
+    {s.type === 'features' && <>
+      <ul>{s.items.map((i) => <li><img class="phone" src={i.image.src} width={i.image.width} height={i.image.height} alt={i.alt} loading="lazy" /><div><h3>{i.title}</h3><p>{i.text}</p></div></li>)}</ul>
+      {s.footnote && <p class="fine">{s.footnote}</p>}
+    </>}
+
+    {s.type === 'sounds' && <>
+      <p class="intro">{s.text}</p>
+      <ul>{s.items.map((i) => <li><button type="button" data-sound={clip(i.sound)} aria-label={`${UI[lang].play}: ${i.word}, ${i.title}`}><b lang="th">{i.word}</b><span>{i.title}</span><small>{i.text}</small></button></li>)}</ul>
+      <script>
+        const player = new Audio();
+        for (const button of document.querySelectorAll<HTMLButtonElement>('[data-sound]')) {
+          button.addEventListener('click', () => { player.src = button.dataset.sound!; void player.play(); });
+        }
+      </script>
+    </>}
+  </div>
+</section>

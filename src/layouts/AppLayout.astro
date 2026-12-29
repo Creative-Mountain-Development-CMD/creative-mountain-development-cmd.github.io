@@ -1,0 +1,46 @@
+---
+import '../styles/fonts.css';
+import '../styles/app.css';
+import { appPath, privacyPath, UI, url, type App, type Lang } from '../lib/site';
+
+interface Props { app: App; lang: Lang; title: string; description: string; page: 'home' | 'privacy' }
+const { app, lang, title, description, page } = Astro.props;
+const { data } = app;
+const t = UI[lang];
+const name = data.name[lang]!;
+const path = page === 'home' ? appPath : privacyPath;
+const others = data.languages.filter((l) => l !== lang);
+const abs = (p: string) => new URL(p, Astro.site).href;
+const th = data.theme;
+const style = `--bg:${th.background};--panel:${th.panel};--text:${th.text};--muted:${th.muted};--line:${th.line};--accent:${th.accent};--on-accent:${th.onAccent}`;
+---
+<!doctype html>
+<html lang={lang} style={style} data-display={th.display} data-pattern={th.pattern}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <meta name="theme-color" content={th.background} />
+    <link rel="canonical" href={abs(path(app, lang))} />
+    {data.languages.length > 1 && data.languages.map((l) => <link rel="alternate" hreflang={l} href={abs(path(app, l))} />)}
+    <link rel="icon" href={data.icon.src} />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={abs(path(app, lang))} />
+    <meta property="og:image" content={abs((data.shareImage ?? data.icon).src)} />
+    {data.shareImage && <meta name="twitter:card" content="summary_large_image" />}
+  </head>
+  <body>
+    <header class="top wrap">
+      <a class="brand" href={appPath(app, lang)}><img src={data.icon.src} width="40" height="40" alt="" /><span>{name}</span></a>
+      {others.map((l) => <a class="lang" href={path(app, l)} lang={l} hreflang={l}>{t.other}</a>)}
+    </header>
+    <main><slot /></main>
+    <footer class="foot wrap">
+      <p>{t.madeBy}</p>
+      <nav><a href={privacyPath(app, lang)}>{t.privacy}</a><a href={url('')}>{t.allApps}</a></nav>
+    </footer>
+  </body>
+</html>

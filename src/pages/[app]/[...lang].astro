@@ -1,0 +1,35 @@
+---
+import Section from '../../components/Section.astro';
+import Store from '../../components/Store.astro';
+import AppLayout from '../../layouts/AppLayout.astro';
+import { appRoutes, type App, type Lang } from '../../lib/site';
+
+export const getStaticPaths = appRoutes;
+interface Props { app: App; lang: Lang }
+const { app, lang } = Astro.props;
+const copy = app.data.copy[lang]!;
+---
+<AppLayout app={app} lang={lang} title={copy.title} description={copy.description} page="home">
+  <section class:list={['hero wrap', { 'is-wide': copy.wide }]}>
+    <div class="hero-text">
+      <h1>{copy.headline}</h1>
+      <p class="lede">{copy.lede}</p>
+      <Store app={app} lang={lang} />
+    </div>
+    {copy.hero && <div class="phones">{copy.hero.map((h) => <img class="phone" src={h.image.src} width={h.image.width} height={h.image.height} alt={h.alt} />)}</div>}
+    {copy.wide && (
+      <picture class="screen">
+        <source media="(max-width: 639px)" srcset={copy.wide.small.src} width={copy.wide.small.width} height={copy.wide.small.height} />
+        <img src={copy.wide.image.src} width={copy.wide.image.width} height={copy.wide.image.height} alt={copy.wide.alt} />
+      </picture>
+    )}
+    {copy.log && (
+      <figure class="log">
+        <h2>{copy.log.title}</h2>
+        <ol>{copy.log.items.map((i) => <li class:list={{ alert: i.alert }}><time>{i.time}</time><div><b>{i.title}</b><p>{i.text}</p></div><span class="tag">{i.tag}</span></li>)}</ol>
+        <figcaption>{copy.log.caption}</figcaption>
+      </figure>
+    )}
+  </section>
+  {copy.sections.map((section) => <Section section={section} app={app} lang={lang} />)}
+</AppLayout>

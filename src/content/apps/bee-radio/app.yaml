@@ -1,0 +1,83 @@
+order: 4
+languages: [en, th]
+name: { en: Bee Radio, th: Bee Radio }
+icon: ./icon.svg
+shareImage: ./og.png
+store: { googlePlay: null }
+theme:
+  background: "#08111A"
+  panel: "#0E1924"
+  text: "#E8F1F5"
+  muted: "#9DB3C0"
+  line: "#1F3445"
+  accent: "#3FD0E6"
+  onAccent: "#00222A"
+  display: plex-thai
+  pattern: none
+copy:
+  en:
+    title: "Bee Radio: stay with your group where there’s no signal"
+    description: Group chat, live friend radar and SOS over Bluetooth, with no SIM, Wi-Fi or internet.
+    headline: Stay with your group where there’s no signal.
+    lede: Bee Radio turns your group’s phones into a small radio network. Each phone passes messages on to the next over Bluetooth, so you can chat, share where you are and call for help with no SIM, Wi-Fi or internet.
+    note: In field testing on real trails. Android first, iOS planned after.
+    hero:
+      - { image: ./04-group.webp, alt: The group screen }
+      - { image: ./05-radar.webp, alt: The friend radar }
+    sections:
+      - type: numbers
+        title: No phone has to reach everyone. Just the next one.
+        text: A group spreads out on a trail. The front and the back are out of range of each other, but the people in between pass every message along.
+        items:
+          - { title: "7", text: "phones a message can travel through" }
+          - { title: "15", text: "phones for an SOS, sent to everyone nearby" }
+          - { title: "0", text: "bars of signal needed" }
+      - type: features
+        items:
+          - { image: ./06-find-friend.webp, alt: An arrow pointing to a friend 520 m away, title: An arrow that points to your friend, text: "Tap someone and the screen becomes a compass: which way, how far, and roughly how long to walk there." }
+          - { image: ./08-chat-group.webp, alt: Group chat with a check-in, title: Chat and check in, text: "One tap tells the group “I’m safe”. If nobody is in range, your message waits and sends itself when someone comes back within 15 minutes." }
+          - { image: ./11-sos.webp, alt: The SOS screen with a hold-to-send button, title: SOS that anyone nearby can hear, text: "Hold the button for 1.5 seconds. Your SOS goes to every Bee Radio phone in range, not only your group, and repeats every 30 seconds until you tap “I’m OK”." }
+          - { image: ./18-group-overdue.webp, alt: Group tab showing a member who is overdue, title: Your friends know if you’re late, text: "Set a back-by time. If you’re 15 minutes past it, every phone in the group gets an alert, even if your own phone has died." }
+          - { image: ./16-rtb.webp, alt: A green arrow leading back along the recorded track, title: Find your way back the way you came, text: "Record your track as you walk. A green arrow leads you back along your own path." }
+      - type: rows
+        title: Only your group can read it
+        items:
+          - { title: "No account, no servers", text: "Pick a name and go. Messages go from phone to phone." }
+          - { title: Encrypted group chat, text: "Only people with your group’s code can read messages, locations and plans. Phones that relay them can’t." }
+          - { title: SOS is open on purpose, text: "It is not encrypted, so any stranger with Bee Radio nearby can see it and come to help." }
+      - type: statement
+        text: Every safety feature is free. For everyone, for good.
+        detail: "Later, optional extras such as sticker packs and colour themes will help pay for it. No ads."
+  th:
+    title: Bee Radio · ไม่มีสัญญาณก็ยังคุยกับกลุ่มได้
+    description: แชทกลุ่ม ดูว่าเพื่อนอยู่ตรงไหน และส่ง SOS ผ่านบลูทูธ ไม่ต้องมีซิม Wi-Fi หรือเน็ต
+    headline: ไม่มีสัญญาณก็ยังคุยกับกลุ่มได้
+    lede: มือถือทุกเครื่องในกลุ่มจะต่อกันเองผ่านบลูทูธ แล้วช่วยกันส่งข้อความต่อๆ ไป เลยแชท ดูว่าเพื่อนอยู่ตรงไหน และขอความช่วยเหลือได้ ไม่ต้องมีซิม ไม่ต้องมี Wi-Fi ไม่ต้องมีเน็ต
+    note: กำลังทดสอบบนเส้นทางเดินป่าจริง ออกบน Android ก่อน ส่วน iOS ตามมาทีหลัง
+    hero:
+      - { image: ./th-01-group.webp, alt: หน้ากลุ่ม }
+      - { image: ./th-02-radar.webp, alt: เรดาร์หาเพื่อน }
+    sections:
+      - type: numbers
+        title: ไม่ต้องส่งถึงทุกคน แค่ถึงคนที่อยู่ใกล้ที่สุดก็พอ
+        text: เดินป่าไปสักพัก กลุ่มก็ยืดยาว คนนำกับคนรั้งท้ายห่างกันเกินระยะบลูทูธ แต่เพื่อนที่เดินอยู่ตรงกลางจะส่งข้อความต่อให้เอง
+        items:
+          - { title: "7", text: "ทอด ที่ข้อความส่งต่อกันได้" }
+          - { title: "15", text: "ทอด สำหรับ SOS ซึ่งทุกคนแถวนั้นเห็น" }
+          - { title: "0", text: "ขีดสัญญาณที่ต้องใช้" }
+      - type: features
+        items:
+          - { image: ./06-find-friend.webp, alt: ลูกศรชี้ไปหาเพื่อนที่อยู่ห่าง 520 เมตร, title: ลูกศรชี้ไปหาเพื่อน, text: "แตะชื่อเพื่อน จอจะเป็นเข็มทิศชี้ไปหาเขา บอกว่าห่างกี่เมตร และเดินไปประมาณกี่นาที" }
+          - { image: ./th-03-chat.webp, alt: แชทกลุ่มที่มีข้อความและการเช็กอิน, title: แชทและเช็กอินได้ แม้ไม่มีสัญญาณ, text: "แตะครั้งเดียวบอกกลุ่มว่า “ปลอดภัย” ถ้าไม่มีใครอยู่ในระยะ ข้อความจะรอไว้ แล้วส่งเองเมื่อมีคนกลับมาในระยะภายใน 15 นาที" }
+          - { image: ./11-sos.webp, alt: หน้า SOS ที่มีปุ่มกดค้าง, title: SOS ถึงทุกคนที่อยู่แถวนั้น, text: "กดปุ่มค้างไว้ 1.5 วินาที SOS จะไปถึงทุกเครื่องที่เปิด Bee Radio อยู่ในระยะ แล้วส่งซ้ำทุก 30 วินาที จนกว่าคุณจะกด “ฉันโอเค”" }
+          - { image: ./th-04-trip.webp, alt: หน้าแผนทริป, title: ถ้ากลับช้า เพื่อนในกลุ่มจะรู้, text: "ตั้งเวลาที่ต้องกลับถึงไว้ ถ้าเลยมา 15 นาที มือถือทุกเครื่องในกลุ่มจะเด้งเตือน ต่อให้มือถือคุณแบตหมดไปแล้วก็ตาม" }
+          - { image: ./16-rtb.webp, alt: ลูกศรสีเขียวพากลับทางเดิม, title: เดินกลับทางเดิมได้ ไม่หลง, text: "เปิดบันทึกเส้นทางไว้ตอนเดิน พอจะกลับก็เดินตามลูกศรสีเขียวย้อนทางเดิม" }
+      - type: rows
+        title: คนนอกกลุ่มอ่านไม่ได้
+        items:
+          - { title: ไม่ต้องสมัคร ไม่มีเซิร์ฟเวอร์, text: "ตั้งชื่อแล้วใช้ได้เลย ข้อความส่งจากมือถือถึงมือถือ" }
+          - { title: แชทกลุ่มเข้ารหัส, text: "ต้องมีรหัสกลุ่มถึงจะอ่านแชท ตำแหน่ง และแผนทริปได้ เครื่องที่ช่วยส่งต่อก็อ่านไม่ได้" }
+          - { title: SOS ตั้งใจให้ทุกคนเห็น, text: "SOS ไม่ได้เข้ารหัส คนแปลกหน้าที่ใช้ Bee Radio อยู่แถวนั้นจะเห็น และมาช่วยได้" }
+      - type: statement
+        text: อะไรที่ช่วยให้ปลอดภัย ใช้ฟรีหมด ทุกคน ตลอดไป
+        detail: ต่อไปจะมีของเสริมให้ซื้อถ้าชอบ เช่น สติกเกอร์และธีมสี ไม่มีโฆษณา

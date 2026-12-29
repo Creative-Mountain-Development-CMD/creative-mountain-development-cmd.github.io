@@ -1,0 +1,38 @@
+---
+import '../styles/fonts.css';
+import '../styles/index.css';
+import { appPath, getApps, url } from '../lib/site';
+const apps = await getApps();
+---
+<!doctype html>
+<html lang="th">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>แอปของ CMD · Creative Mountain Development</title>
+    <meta name="description" content="แอปทั้งหมดที่ทำโดย Creative Mountain Development" />
+    <link rel="canonical" href={new URL(url(''), Astro.site).href} />
+    <link rel="icon" href={url('favicon.png')} />
+  </head>
+  <body>
+    <header><img src={url('cmd-mark.svg')} width="44" height="44" alt="" /><h1>แอปของ CMD</h1></header>
+    <main>
+      <ul>
+        {apps.map((app) => {
+          const lang = app.data.languages[0];
+          const { theme } = app.data;
+          return (
+            <li style={`--bg:${theme.background};--text:${theme.text};--line:${theme.line}`}>
+              <a href={appPath(app, lang)} lang={lang}>
+                <img src={app.data.icon.src} width="64" height="64" alt="" />
+                <h2>{app.data.name[lang]}</h2>
+                <p>{app.data.copy[lang]!.description}</p>
+              </a>
+            </li>
+          );
+        })}
+      </ul>
+    </main>
+    <footer>Creative Mountain Development</footer>
+  </body>
+</html>
